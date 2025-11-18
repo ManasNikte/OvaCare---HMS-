@@ -86,3 +86,37 @@ Since Render free tier sleeps automatically, **please wait 3–4 minutes** after
 👉 **Live Project URL:** https://ovacare.onrender.com/
 
 ---
+
+## 🔐 Code Availability & Security Notice
+
+The complete source code for **OvaCare – HealthGuard** is stored in a **private repository**.  
+This is intentional because the project contains:
+
+- MongoDB/Mongoose connection strings  
+- API keys and sensitive environment variables  
+- Secure backend logic and protected routes  
+- Database access credentials  
+
+To ensure **data security, privacy compliance, and responsible code sharing**, the repository is **not publicly available**.
+
+However, the **live deployed website** is accessible anytime:
+
+👉 https://ovacare.onrender.com/  
+*(Please allow 3–4 minutes for the free Render server to spin up.)*
+
+If you would like to **review the source code**, collaborate, or explore the technical implementation, feel free to reach out.
+
+---
+
+## 📬 Contact  
+If you wish to access the private codebase or discuss the project:
+
+**👨‍💻 Manas Nikte**  
+Email: *manas.nikte@irrecordings.com*  
+LinkedIn: https://www.linkedin.com/in/manasnikte/  
+Portfolio: http://manasnikte.netlify.app  
+
+I’d be happy to walk you through the architecture, models, and system design.
+
+---
+
