@@ -112,7 +112,7 @@ If you would like to **review the source code**, collaborate, or explore the tec
 If you wish to access the private codebase or discuss the project:
 
 **👨‍💻 Manas Nikte**  
-Email: *manas.nikte@irrecordings.com*  
+Email: *manas.nikte@gmail.com*  
 LinkedIn: https://www.linkedin.com/in/manasnikte/  
 Portfolio: http://manasnikte.netlify.app  
 
