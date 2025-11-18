@@ -86,5 +86,3 @@ Since Render free tier sleeps automatically, **please wait 3–4 minutes** after
 👉 **Live Project URL:** https://ovacare.onrender.com/
 
 ---
-
-## 🗂️ Project Structure  
